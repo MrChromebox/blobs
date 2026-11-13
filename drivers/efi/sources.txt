@@ -1,0 +1,23 @@
+Network drivers
+===============
+
+ASIX AX88179 / AX88178A / AX88772D USB 3.x UEFI driver
+  Version 3.3.1 (2026-03-31)
+  https://www.asix.com.tw/en/product/USBEthernet/Super-Speed_USB_Ethernet/AX88179A
+  File: Ax88179.efi (X64 signed)
+  License: LGPLv3 (LICENSE_ASIX.txt)
+
+ASIX AX88772C / AX88772B / AX88772A USB 2.0 UEFI driver
+  Version 2.8.0 (2023-12-12)
+  https://www.asix.com.tw/en/product/USBEthernet/High-Speed_USB_Ethernet/AX88772C
+  File: Ax88772.efi (X64 signed)
+
+Realtek PCIe FE / GbE / 2.5GbE / 5G / 10G UEFI UNDI driver
+  Version 2.081 (2026-09-11)
+  https://www.realtek.com/Download/List?cate_id=584
+  File: RtkUndiDxe.efi (X64)
+
+Realtek USB FE / GbE / 2.5GbE / 5G / 10G UEFI UNDI driver
+  Version 2.048 (2025-08-14)
+  https://www.realtek.com/Download/List?cate_id=585
+  File: RtkUsbUndiDxe.efi (X64, SignedBy_MSFT2011UEFICA)
